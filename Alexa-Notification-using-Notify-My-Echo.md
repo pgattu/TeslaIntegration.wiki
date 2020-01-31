@@ -1,4 +1,5 @@
-![Notify Me](https://images-na.ssl-images-amazon.com/images/I/713JjhhMlYL.png =100x100)
+![Notify Me](https://images-na.ssl-images-amazon.com/images/I/713JjhhMlYL.png)
+<img src="https://images-na.ssl-images-amazon.com/images/I/713JjhhMlYL.png" alt="drawing" width="200"/>
 
 Use Notify Me, a free Alexa skill, to receive customized notifications on all your Alexa-enabled devices.
 
