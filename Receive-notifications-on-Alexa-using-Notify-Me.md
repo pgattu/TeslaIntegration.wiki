@@ -1,1 +1,0 @@
-Use Notify Me free skill on your Alexa to receive customized notifications.
