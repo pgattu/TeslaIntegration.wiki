@@ -1,4 +1,10 @@
-The following instructions will help you setup email on your Raspberry Pi using Gmail's SMTP service.
+The following instructions will help you setup your Raspberry Pi to send emails using Gmail's free SMTP service.
+
+* Setup your Gmail account to allow Raspberry Pi to send emails.  To do this, grant permissions to less secure apps to use your Gmail account.  If you don't want to do this on your main Gmail account, create a secondary Gmail account and grant access to less secure apps on your secondary account.
+  * Go to your [Google Account](https://myaccount.google.com)
+  * Click **Security** in the left menu.
+  * Towards the bottom of the page, in the **Less secure app access** panel, click **Turn on access**.
+  * Turn ON **Allow less secure apps**
 
 * Install `ssmtp` and `mailutils` packages on your Raspberry Pi using the following commands.
 ```
