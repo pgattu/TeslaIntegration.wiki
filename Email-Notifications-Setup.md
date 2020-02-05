@@ -1,4 +1,4 @@
-The following instructions will help you setup mail on your Raspberry Pi using Gmail's SMTP service.
+The following instructions will help you setup email on your Raspberry Pi using Gmail's SMTP service.
 
 * Install `ssmtp` and `mailutils` packages on your Raspberry Pi using the following commands.
 ```
